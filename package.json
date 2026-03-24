@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.11.2",
+    "concurrently": "^9.2.1",
+    "react-redux": "^9.2.0"
+  },
+  "name": "redux-table",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
